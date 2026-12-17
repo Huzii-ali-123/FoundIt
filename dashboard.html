@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Dashboard | FoundIt</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous"><link rel="stylesheet" href="css/style.css">
+</head>
+<body><div class="container" id="pageTop">
+    
+    <nav class="navbar"><a class="brand" href="index.html">FoundIt<span>.</span></a><div class="nav-links"><a href="index.html">Home</a><a href="browse.html">Browse</a><a href="report.html">Report Item</a><a href="matches.html">Matches</a><a href="claims.html">Claims</a><a class="active" href="dashboard.html">Dashboard</a><a id="profileLink" class="profile-link" href="login.html" aria-label="Account"><span id="profileInitial">?</span></a></div></nav>
+    <div class="section-heading"><div><p class="eyebrow">Your overview</p><h1>My dashboard</h1><p id="dashboardUser">No account signed in</p></div><button class="btn btn-outline" onclick="logout()">Log out</button></div>
+    <div id="dashboardMessage" class="alert">Log in to view your own reports and claims. <a href="login.html">Open the account page</a></div>
+    <div id="dashboardContent">
+    <p class="small-note">Your dashboard shows reports and claims created with this account.</p>
+    <div class="row g-3 mt-2">
+        <div class="col-6 col-md-3"><div class="stat-card"><div id="dashTotal" class="stat-number">0</div><div class="stat-label">Reports</div></div></div>
+        <div class="col-6 col-md-3"><div class="stat-card"><div id="dashLost" class="stat-number">0</div><div class="stat-label">Lost</div></div></div>
+        <div class="col-6 col-md-3"><div class="stat-card"><div id="dashFound" class="stat-number">0</div><div class="stat-label">Found</div></div></div>
+        <div class="col-6 col-md-3"><div class="stat-card"><div id="pendingCount" class="stat-number">0</div><div class="stat-label">Pending claims</div></div></div>
+    </div>
+    <div class="section-heading"><div><p class="eyebrow">Try the status flow</p><h2>Your report controls</h2></div><button class="btn btn-outline" onclick="resetMyData()">Reset my data</button></div>
+    <div class="row" id="statusButtons"></div>
+    <div class="row g-3 mt-2"><div class="col-md-6"><div class="info-card"><p class="eyebrow">Account overview</p><h3>Personal activity</h3><p class="mb-0">Reports and claims you create are connected to your account. Campus reports remain searchable on the shared board.</p></div></div><div class="col-md-6"><div class="info-card"><p class="eyebrow">Manage your data</p><h3>Reset your entries</h3><p class="mb-0">Reset removes only reports and claims linked to your signed-in account.</p></div></div></div>
+    <section class="cta-banner"><div><p class="eyebrow">Back to the student view</p><h2>Search the campus board.</h2><p>Try a keyword, category, or campus location filter.</p></div><a class="btn btn-outline" href="browse.html">Browse reports</a></section>
+    </div>
+    <footer class="site-footer"><div class="row g-4 align-items-center"><div class="col-lg-6"><p class="eyebrow">KIET · North Nazimabad</p><h2>Lost doesn’t have to stay lost.</h2><p>FoundIt helps the KIET community report missing belongings and share found items.</p></div><div class="col-sm-6 col-lg-3 footer-links"><h3>Explore FoundIt</h3><a href="browse.html">Browse campus reports</a><a href="matches.html">Check potential matches</a><a href="claims.html">Claims and recovery</a></div><div class="col-sm-6 col-lg-3 footer-cta"><p>Have a report to share?</p><a class="btn btn-outline" href="report.html">Post an item</a></div></div><div class="footer-bottom row"><div class="col-sm-8"><p>FoundIt · KIET North Nazimabad · Campus lost and found</p></div><div class="col-sm-4 text-sm-end"><a href="#pageTop">Back to top ↑</a></div></div></footer>
+</div>
+<script src="js/jquery-3.4.1.min.js"></script><script src="js/data.js"></script><script src="js/nav.js"></script><script src="js/auth.js"></script><script src="js/dashboard.js"></script>
+</body></html>

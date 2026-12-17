@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>FoundIt | KIET Campus</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body><div class="container" id="pageTop">
+    
+    <nav class="navbar"><a class="brand" href="index.html">FoundIt<span>.</span></a><div class="nav-links"><a class="active" href="index.html">Home</a><a href="browse.html">Browse</a><a href="report.html">Report Item</a><a href="matches.html">Matches</a><a href="claims.html">Claims</a><a href="dashboard.html">Dashboard</a><a id="profileLink" class="profile-link" href="login.html" aria-label="Account"><span id="profileInitial">?</span></a></div></nav>
+    <div class="ticker"><span>LOST SOMETHING? &nbsp; REPORT IT. &nbsp; SEARCH THE CAMPUS. &nbsp; HELP IT FIND ITS WAY BACK. &nbsp; LOST SOMETHING? &nbsp; REPORT IT. &nbsp; SEARCH THE CAMPUS. &nbsp; HELP IT FIND ITS WAY BACK.</span></div>
+    <section class="hero-panel">
+        <div class="row align-items-center g-4">
+            <div class="col-md-7">
+                <p class="eyebrow">KIET · North Nazimabad</p>
+                <h1 class="hero-title">Lost something?<br><span>Let’s bring it back.</span></h1>
+                <p class="hero-copy">A simple campus space to report missing belongings, find recent reports, and reconnect items with their owners.</p>
+                <a class="btn" href="report.html">Create a report</a><a class="btn btn-outline" href="browse.html">Browse items</a>
+            </div>
+            <div class="col-md-5">
+                <div class="hero-art"><p class="eyebrow">FoundIt · KIET</p><div class="found-card"><p class="eyebrow">Campus lost & found</p><h3>Item. Place. Date.</h3><div class="tiny-line"></div><div class="tiny-line short"></div><p>Clear details help people reconnect.</p><span class="badge">North Nazimabad</span></div></div>
+            </div>
+        </div>
+    </section>
+    <form action="browse.html" method="get" class="search-row row align-items-center" onsubmit="saveHomeSearch()">
+        <div class="col-md-9"><input id="homeSearch" class="form-control mb-0" type="text" name="keyword" placeholder="Try “wallet”, “keys”, or “ID card”"></div>
+        <div class="col-md-3"><input class="btn w-100" type="submit" value="Search campus reports"></div>
+    </form>
+    <div class="section-heading"><div><p class="eyebrow">A quick campus snapshot</p><h2>Reports at a glance</h2></div><a href="dashboard.html">Open your dashboard →</a></div>
+    <div class="row g-3">
+        <div class="col-6 col-md-3"><div class="stat-card"><div class="stat-number" id="totalCount">0</div><div class="stat-label">Total reports</div></div></div>
+        <div class="col-6 col-md-3"><div class="stat-card"><div class="stat-number" id="lostCount">0</div><div class="stat-label">Lost</div></div></div>
+        <div class="col-6 col-md-3"><div class="stat-card"><div class="stat-number" id="foundCount">0</div><div class="stat-label">Found</div></div></div>
+        <div class="col-6 col-md-3"><div class="stat-card"><div class="stat-number" id="recoveredCount">0</div><div class="stat-label">Recovered</div></div></div>
+    </div>
+    <div class="section-heading"><div><p class="eyebrow">Just added</p><h2>Latest campus reports</h2></div><a href="browse.html">See all reports →</a></div>
+    <div class="page-panel table-responsive"><table class="table mb-0"><thead><tr><th>ID</th><th>Type</th><th>Item</th><th>Location</th><th>Date</th></tr></thead><tbody id="recentReports"></tbody></table></div>
+    <div class="section-heading"><div><p class="eyebrow">Three simple steps</p><h2>From lost to found</h2></div></div>
+    <div class="row g-3">
+        <div class="col-md-4"><div class="step-card"><p class="step-number">01</p><h3>Tell the campus</h3><p>Post a clear Lost or Found report with the item, place, and date.</p><a href="report.html">Start a report →</a></div></div>
+        <div class="col-md-4"><div class="step-card"><p class="step-number">02</p><h3>Search together</h3><p>Browse recent posts or check a simple suggestion for a possible match.</p><a href="browse.html">Search reports →</a></div></div>
+        <div class="col-md-4"><div class="step-card"><p class="step-number">03</p><h3>Confirm the details</h3><p>Submit a claim for review and update the item after it is returned.</p><a href="claims.html">Open claims →</a></div></div>
+    </div>
+    <section class="cta-banner"><div><p class="eyebrow">Small action, big relief</p><h2>Found something on campus?</h2><p>Add it to the board so its owner has a place to look.</p></div><a class="btn btn-outline" href="report.html">Post a found item</a></section>
+    <div class="row g-3">
+        <div class="col-md-7"><div class="info-card"><p class="eyebrow">A quick reminder</p><h3>Keep one detail private</h3><p>When posting a found item, leave a unique identifying detail out of the description. A claimant can use that detail to help confirm ownership.</p></div></div>
+        <div class="col-md-5"><div class="info-card"><p class="eyebrow">Your account</p><h3>Your personal dashboard</h3><p>Reports and claims you create are grouped under your account. The campus board stays open for everyone using this browser.</p><a href="dashboard.html">View your dashboard →</a></div></div>
+    </div>
+    <div class="section-heading"><div><p class="eyebrow">Campus essentials</p><h2>What belongs on the board?</h2><p>Found a small item between classes? A useful report can help its owner spot it.</p></div></div>
+    <div class="row g-3">
+        <div class="col-md-4"><div class="step-card"><p class="step-number">ID</p><h3>Cards and wallets</h3><p>Say where you saw it and describe the outside. Keep names, numbers, and unique marks private.</p><a href="browse.html">Look for an ID or wallet →</a></div></div>
+        <div class="col-md-4"><div class="step-card"><p class="step-number">KIT</p><h3>Keys and chargers</h3><p>Describe the color, shape, or connector. Add a location such as a lab, library, or cafeteria.</p><a href="report.html">Report a small item →</a></div></div>
+        <div class="col-md-4"><div class="step-card"><p class="step-number">CLASS</p><h3>Books and bottles</h3><p>Use a short name and an identifying detail so a search can narrow down similar items.</p><a href="matches.html">Check possible matches →</a></div></div>
+    </div>
+    <div class="section-heading"><div><p class="eyebrow">Before you get started</p><h2>Quick questions</h2></div></div>
+    <div class="row g-3">
+        <div class="col-md-6"><div class="info-card"><h3>Will other students see my post?</h3><p>Reports are saved in this browser and appear on the campus board available here.</p></div></div>
+        <div class="col-md-6"><div class="info-card"><h3>Does a match score prove the item is mine?</h3><p>No. The score only compares a few report details. A real handoff should always include a careful ownership check.</p></div></div>
+    </div>
+    <footer class="site-footer"><div class="row g-4 align-items-center"><div class="col-lg-6"><p class="eyebrow">KIET · North Nazimabad</p><h2>Lost doesn’t have to stay lost.</h2><p>FoundIt helps the KIET community report missing belongings and share found items.</p></div><div class="col-sm-6 col-lg-3 footer-links"><h3>Explore FoundIt</h3><a href="browse.html">Browse campus reports</a><a href="matches.html">Check potential matches</a><a href="claims.html">Claims and recovery</a></div><div class="col-sm-6 col-lg-3 footer-cta"><p>Have a report to share?</p><a class="btn btn-outline" href="report.html">Post an item</a></div></div><div class="footer-bottom row"><div class="col-sm-8"><p>FoundIt · KIET North Nazimabad · Campus lost and found</p></div><div class="col-sm-4 text-sm-end"><a href="#pageTop">Back to top ↑</a></div></div></footer>
+</div>
+<script src="js/jquery-3.4.1.min.js"></script><script src="js/data.js"></script><script src="js/nav.js"></script><script src="js/home.js"></script>
+</body></html>
